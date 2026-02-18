@@ -1,0 +1,19 @@
+# Ignore everything
+*
+
+# Allow src folder structure
+!src/
+!src/**/
+
+# Allow only specific files
+!src/App.tsx
+!src/main.tsx
+!src/App.css
+
+# Allow vite config
+!vite.config.ts
+
+# Always allow these important files
+!.gitignore
+!package.json
+!package-lock.json

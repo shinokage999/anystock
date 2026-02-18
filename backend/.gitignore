@@ -1,0 +1,35 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build / distribution
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Model files
+*.pkl
+*.pt
+*.h5
+
+# Data files
+*.csv
+*.xlsx
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+.vscode/
